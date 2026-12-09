@@ -1,6 +1,6 @@
 # MHW Armor Viewer assets, part 2
 
-Asset files for the [MHW Armor Viewer](https://armoredraven17.github.io/mhw-armor-viewer/) (`models/hair`, `models/wp`, `tex/0`, `tex/1`, `wtex/0`, `wtex/1`, `wtex/2`). They are served from here because a GitHub Pages site may hold at most 1 GB; the viewer loads them from this site. Not an app on its own.
+Asset files for the [MHW Armor Viewer](https://armoredraven17.github.io/mhw-armor-viewer/) (`models/hair`, `models/wp`, `tex/0`, `tex/1`). They are served from here because a GitHub Pages site may hold at most 1 GB; the viewer loads them from this site. Not an app on its own.
 
 Built by `scripts/publish_split.py` in the viewer's repo, https://github.com/ArmoredRaven17/mhw-armor-viewer.
 
